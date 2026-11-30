@@ -222,13 +222,13 @@
 [![Total coding time](https://wakatime.com/badge/user/440d9c4b-6f03-44a6-8e43-16169a251e1f.svg)](https://wakatime.com/@vbatecan)
 
 <!--START_SECTION:waka-->
-![AI Code Time](http://img.shields.io/badge/AI%20Code%20Time-807%20hrs%2047%20mins-blue?style=flat)
+![AI Code Time](http://img.shields.io/badge/AI%20Code%20Time-810%20hrs%2033%20mins-blue?style=flat)
 
 **🐱 My GitHub Data** 
 
 > 📦 1.8 MB Used in GitHub's Storage 
  > 
-> 🏆 3,946 Contributions in the Year 2026
+> 🏆 3,966 Contributions in the Year 2026
  > 
 > 💼 Opted to Hire
  > 
@@ -239,21 +239,21 @@
 **I'm an Early 🐤** 
 
 ```text
-🌞 Morning                1955 commits        ██████░░░░░░░░░░░░░░░░░░░   24.58 % 
-🌆 Daytime                3044 commits        ██████████░░░░░░░░░░░░░░░   38.27 % 
-🌃 Evening                2794 commits        █████████░░░░░░░░░░░░░░░░   35.13 % 
+🌞 Morning                1955 commits        ██████░░░░░░░░░░░░░░░░░░░   24.56 % 
+🌆 Daytime                3044 commits        ██████████░░░░░░░░░░░░░░░   38.25 % 
+🌃 Evening                2799 commits        █████████░░░░░░░░░░░░░░░░   35.17 % 
 🌙 Night                  161 commits         █░░░░░░░░░░░░░░░░░░░░░░░░   02.02 % 
 ```
 📅 **I'm Most Productive on Saturday** 
 
 ```text
-Monday                   776 commits         ██░░░░░░░░░░░░░░░░░░░░░░░   09.76 % 
-Tuesday                  987 commits         ███░░░░░░░░░░░░░░░░░░░░░░   12.41 % 
-Wednesday                1040 commits        ███░░░░░░░░░░░░░░░░░░░░░░   13.08 % 
-Thursday                 1160 commits        ████░░░░░░░░░░░░░░░░░░░░░   14.58 % 
-Friday                   1015 commits        ███░░░░░░░░░░░░░░░░░░░░░░   12.76 % 
-Saturday                 1787 commits        ██████░░░░░░░░░░░░░░░░░░░   22.47 % 
-Sunday                   1189 commits        ████░░░░░░░░░░░░░░░░░░░░░   14.95 % 
+Monday                   776 commits         ██░░░░░░░░░░░░░░░░░░░░░░░   09.75 % 
+Tuesday                  987 commits         ███░░░░░░░░░░░░░░░░░░░░░░   12.40 % 
+Wednesday                1040 commits        ███░░░░░░░░░░░░░░░░░░░░░░   13.07 % 
+Thursday                 1160 commits        ████░░░░░░░░░░░░░░░░░░░░░   14.57 % 
+Friday                   1015 commits        ███░░░░░░░░░░░░░░░░░░░░░░   12.75 % 
+Saturday                 1787 commits        ██████░░░░░░░░░░░░░░░░░░░   22.45 % 
+Sunday                   1194 commits        ████░░░░░░░░░░░░░░░░░░░░░   15.00 % 
 ```
 
 
@@ -263,27 +263,27 @@ Sunday                   1189 commits        ████░░░░░░░�
 🕑︎ Time Zone: Asia/Manila
 
 💬 Programming Languages: 
-Dart                     16 hrs 16 mins      ████████████████░░░░░░░░░   62.42 % 
-Other                    2 hrs 35 mins       ██░░░░░░░░░░░░░░░░░░░░░░░   09.95 % 
-Markdown                 1 hr 35 mins        ██░░░░░░░░░░░░░░░░░░░░░░░   06.07 % 
-TypeScript               1 hr 28 mins        █░░░░░░░░░░░░░░░░░░░░░░░░   05.67 % 
-Python                   1 hr 5 mins         █░░░░░░░░░░░░░░░░░░░░░░░░   04.16 % 
+Dart                     10 hrs 16 mins      ██████████░░░░░░░░░░░░░░░   41.60 % 
+Markdown                 3 hrs 32 mins       ████░░░░░░░░░░░░░░░░░░░░░   14.34 % 
+Python                   2 hrs 49 mins       ███░░░░░░░░░░░░░░░░░░░░░░   11.46 % 
+TypeScript               2 hrs 19 mins       ██░░░░░░░░░░░░░░░░░░░░░░░   09.40 % 
+Other                    2 hrs 14 mins       ██░░░░░░░░░░░░░░░░░░░░░░░   09.06 % 
 
 🔥 Editors: 
-VS Code                  18 hrs 17 mins      ██████████████████░░░░░░░   70.16 % 
-Claude Code              4 hrs 23 mins       ████░░░░░░░░░░░░░░░░░░░░░   16.82 % 
-Codex CLI                2 hrs 57 mins       ███░░░░░░░░░░░░░░░░░░░░░░   11.35 % 
-Antigravity CLI          26 mins             ░░░░░░░░░░░░░░░░░░░░░░░░░   01.67 % 
+VS Code                  18 hrs 39 mins      ███████████████████░░░░░░   75.47 % 
+Codex CLI                3 hrs 50 mins       ████░░░░░░░░░░░░░░░░░░░░░   15.52 % 
+Codex Vscode             1 hr 20 mins        █░░░░░░░░░░░░░░░░░░░░░░░░   05.42 % 
+Antigravity CLI          53 mins             █░░░░░░░░░░░░░░░░░░░░░░░░   03.59 % 
 
 🐱‍💻 Projects: 
-pikash_flutter           21 hrs 24 mins      █████████████████████░░░░   82.12 % 
-shelf-app                1 hr 30 mins        █░░░░░░░░░░░░░░░░░░░░░░░░   05.76 % 
-Stats                    35 mins             █░░░░░░░░░░░░░░░░░░░░░░░░   02.24 % 
-memories_v2              30 mins             ░░░░░░░░░░░░░░░░░░░░░░░░░   01.95 % 
-InventorySystem          27 mins             ░░░░░░░░░░░░░░░░░░░░░░░░░   01.73 % 
+pikash_flutter           16 hrs 15 mins      ████████████████░░░░░░░░░   65.79 % 
+pikash-manager           3 hrs 40 mins       ████░░░░░░░░░░░░░░░░░░░░░   14.88 % 
+shelf-app                1 hr 30 mins        ██░░░░░░░░░░░░░░░░░░░░░░░   06.08 % 
+pikash-support-site      1 hr 3 mins         █░░░░░░░░░░░░░░░░░░░░░░░░   04.28 % 
+Stats                    43 mins             █░░░░░░░░░░░░░░░░░░░░░░░░   02.90 % 
 
 💻 Operating System: 
-Windows                  26 hrs 4 mins       █████████████████████████   100.00 % 
+Windows                  24 hrs 43 mins      █████████████████████████   100.00 % 
 ```
 
 **I Mostly Code in TypeScript** 
@@ -303,7 +303,7 @@ Svelte                   1 repo              ░░░░░░░░░░░�
 ![Lines of Code chart](https://raw.githubusercontent.com/vbatecan/vbatecan/main/assets/bar_graph.png)
 
 
- Last Updated on 28/11/2026 23:53:41 UTC
+ Last Updated on 30/11/2026 00:37:59 UTC
 <!--END_SECTION:waka-->
 
 
