@@ -222,7 +222,7 @@
 [![Total coding time](https://wakatime.com/badge/user/440d9c4b-6f03-44a6-8e43-16169a251e1f.svg)](https://wakatime.com/@vbatecan)
 
 <!--START_SECTION:waka-->
-![AI Code Time](http://img.shields.io/badge/AI%20Code%20Time-825%20hrs%2036%20mins-blue?style=flat)
+![AI Code Time](http://img.shields.io/badge/AI%20Code%20Time-827%20hrs%208%20mins-blue?style=flat)
 
 **🐱 My GitHub Data** 
 
@@ -232,9 +232,9 @@
  > 
 > 💼 Opted to Hire
  > 
-> 📜 77 Public Repositories 
+> 📜 78 Public Repositories 
  > 
-> 🔑 58 Private Repositories 
+> 🔑 57 Private Repositories 
  > 
 **I'm an Early 🐤** 
 
@@ -263,27 +263,28 @@ Sunday                   1218 commits        ████░░░░░░░�
 🕑︎ Time Zone: Asia/Manila
 
 💬 Programming Languages: 
-Python                   5 hrs 23 mins       █████░░░░░░░░░░░░░░░░░░░░   21.99 % 
-Dart                     3 hrs 54 mins       ████░░░░░░░░░░░░░░░░░░░░░   15.94 % 
-Markdown                 3 hrs 52 mins       ████░░░░░░░░░░░░░░░░░░░░░   15.84 % 
-Other                    3 hrs 26 mins       ████░░░░░░░░░░░░░░░░░░░░░   14.05 % 
-PHP                      1 hr 21 mins        █░░░░░░░░░░░░░░░░░░░░░░░░   05.55 % 
+Other                    13 hrs 46 mins      ██████████░░░░░░░░░░░░░░░   38.08 % 
+Python                   6 hrs 49 mins       █████░░░░░░░░░░░░░░░░░░░░   18.85 % 
+Markdown                 3 hrs 58 mins       ███░░░░░░░░░░░░░░░░░░░░░░   10.99 % 
+TSV                      1 hr 42 mins        █░░░░░░░░░░░░░░░░░░░░░░░░   04.74 % 
+JavaScript               1 hr 30 mins        █░░░░░░░░░░░░░░░░░░░░░░░░   04.19 % 
 
 🔥 Editors: 
-VS Code                  16 hrs 58 mins      █████████████████░░░░░░░░   69.29 % 
-Codex CLI                5 hrs 17 mins       █████░░░░░░░░░░░░░░░░░░░░   21.62 % 
-Codex Vscode             1 hr 20 mins        █░░░░░░░░░░░░░░░░░░░░░░░░   05.46 % 
-Antigravity CLI          53 mins             █░░░░░░░░░░░░░░░░░░░░░░░░   03.63 % 
+VS Code                  24 hrs 7 mins       █████████████████░░░░░░░░   66.68 % 
+Antigravity CLI          6 hrs 32 mins       █████░░░░░░░░░░░░░░░░░░░░   18.10 % 
+Codex CLI                3 hrs 54 mins       ███░░░░░░░░░░░░░░░░░░░░░░   10.82 % 
+Codex Vscode             1 hr 26 mins        █░░░░░░░░░░░░░░░░░░░░░░░░   03.97 % 
+Open Design              7 mins              ░░░░░░░░░░░░░░░░░░░░░░░░░   00.36 % 
 
 🐱‍💻 Projects: 
-pikash_flutter           9 hrs 43 mins       ██████████░░░░░░░░░░░░░░░   39.72 % 
-pikash-manager           3 hrs 40 mins       ████░░░░░░░░░░░░░░░░░░░░░   15.01 % 
-Sunrise_admin            2 hrs 57 mins       ███░░░░░░░░░░░░░░░░░░░░░░   12.09 % 
-Sunrise                  2 hrs 54 mins       ███░░░░░░░░░░░░░░░░░░░░░░   11.88 % 
-InventorySystem          2 hrs 9 mins        ██░░░░░░░░░░░░░░░░░░░░░░░   08.81 % 
+pikash_flutter           10 hrs 21 mins      ███████░░░░░░░░░░░░░░░░░░   28.64 % 
+pikash-manager           9 hrs 29 mins       ███████░░░░░░░░░░░░░░░░░░   26.23 % 
+InventorySystem          4 hrs 38 mins       ███░░░░░░░░░░░░░░░░░░░░░░   12.82 % 
+Sunrise_admin            2 hrs 57 mins       ██░░░░░░░░░░░░░░░░░░░░░░░   08.19 % 
+Sunrise                  2 hrs 54 mins       ██░░░░░░░░░░░░░░░░░░░░░░░   08.04 % 
 
 💻 Operating System: 
-Windows                  24 hrs 29 mins      █████████████████████████   100.00 % 
+Windows                  36 hrs 10 mins      █████████████████████████   100.00 % 
 ```
 
 **I Mostly Code in TypeScript** 
@@ -303,7 +304,7 @@ Svelte                   1 repo              ░░░░░░░░░░░�
 ![Lines of Code chart](https://raw.githubusercontent.com/vbatecan/vbatecan/main/assets/bar_graph.png)
 
 
- Last Updated on 02/12/2026 15:16:25 UTC
+ Last Updated on 03/12/2026 19:50:25 UTC
 <!--END_SECTION:waka-->
 
 
