@@ -228,7 +228,7 @@
 
 > 📦 1.9 MB Used in GitHub's Storage 
  > 
-> 🏆 4,024 Contributions in the Year 2026
+> 🏆 4,054 Contributions in the Year 2026
  > 
 > 💼 Opted to Hire
  > 
@@ -263,28 +263,25 @@ Sunday                   1218 commits        ████░░░░░░░�
 🕑︎ Time Zone: Asia/Manila
 
 💬 Programming Languages: 
-Other                    7 hrs 34 mins       ███████░░░░░░░░░░░░░░░░░░   26.65 % 
-Python                   6 hrs 46 mins       ██████░░░░░░░░░░░░░░░░░░░   23.83 % 
-Markdown                 3 hrs 51 mins       ███░░░░░░░░░░░░░░░░░░░░░░   13.58 % 
-TSV                      1 hr 42 mins        ██░░░░░░░░░░░░░░░░░░░░░░░   06.03 % 
-PHP                      1 hr 21 mins        █░░░░░░░░░░░░░░░░░░░░░░░░   04.78 % 
+Python                   3 hrs 3 mins        ████████░░░░░░░░░░░░░░░░░   30.16 % 
+Other                    1 hr 25 mins        ████░░░░░░░░░░░░░░░░░░░░░   14.05 % 
+PHP                      1 hr 21 mins        ███░░░░░░░░░░░░░░░░░░░░░░   13.41 % 
+JavaScript               1 hr 1 min          ███░░░░░░░░░░░░░░░░░░░░░░   10.15 % 
+C#                       58 mins             ██░░░░░░░░░░░░░░░░░░░░░░░   09.66 % 
 
 🔥 Editors: 
-VS Code                  24 hrs 6 mins       █████████████████████░░░░   84.82 % 
-Codex CLI                2 hrs 28 mins       ██░░░░░░░░░░░░░░░░░░░░░░░   08.72 % 
-Codex Vscode             1 hr 22 mins        █░░░░░░░░░░░░░░░░░░░░░░░░   04.84 % 
-Antigravity CLI          27 mins             ░░░░░░░░░░░░░░░░░░░░░░░░░   01.59 % 
-Antigravity              0 secs              ░░░░░░░░░░░░░░░░░░░░░░░░░   00.03 % 
+VS Code                  8 hrs 32 mins       █████████████████████░░░░   84.22 % 
+Codex CLI                1 hr 35 mins        ████░░░░░░░░░░░░░░░░░░░░░   15.78 % 
 
 🐱‍💻 Projects: 
-pikash_flutter           7 hrs 30 mins       ███████░░░░░░░░░░░░░░░░░░   26.42 % 
-pikash-manager           7 hrs 23 mins       ███████░░░░░░░░░░░░░░░░░░   26.02 % 
-InventorySystem          4 hrs 38 mins       ████░░░░░░░░░░░░░░░░░░░░░   16.31 % 
-Sunrise_admin            2 hrs 57 mins       ███░░░░░░░░░░░░░░░░░░░░░░   10.42 % 
-Sunrise                  2 hrs 54 mins       ███░░░░░░░░░░░░░░░░░░░░░░   10.23 % 
+Sunrise_admin            2 hrs 57 mins       ███████░░░░░░░░░░░░░░░░░░   29.21 % 
+Sunrise                  2 hrs 54 mins       ███████░░░░░░░░░░░░░░░░░░   28.70 % 
+InventorySystem          1 hr 53 mins        █████░░░░░░░░░░░░░░░░░░░░   18.58 % 
+pikash_flutter           1 hr 6 mins         ███░░░░░░░░░░░░░░░░░░░░░░   10.91 % 
+toeic-automation         1 hr 5 mins         ███░░░░░░░░░░░░░░░░░░░░░░   10.84 % 
 
 💻 Operating System: 
-Windows                  28 hrs 25 mins      █████████████████████████   100.00 % 
+Windows                  10 hrs 8 mins       █████████████████████████   100.00 % 
 ```
 
 **I Mostly Code in TypeScript** 
@@ -304,7 +301,7 @@ Svelte                   1 repo              ░░░░░░░░░░░�
 ![Lines of Code chart](https://raw.githubusercontent.com/vbatecan/vbatecan/main/assets/bar_graph.png)
 
 
- Last Updated on 06/12/2026 00:25:11 UTC
+ Last Updated on 07/12/2026 00:31:11 UTC
 <!--END_SECTION:waka-->
 
 
