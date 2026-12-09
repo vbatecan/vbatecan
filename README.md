@@ -263,25 +263,22 @@ Sunday                   1218 commits        ████░░░░░░░�
 🕑︎ Time Zone: Asia/Manila
 
 💬 Programming Languages: 
-Python                   3 hrs 3 mins        ████████░░░░░░░░░░░░░░░░░   30.16 % 
-Other                    1 hr 25 mins        ████░░░░░░░░░░░░░░░░░░░░░   14.05 % 
-PHP                      1 hr 21 mins        ███░░░░░░░░░░░░░░░░░░░░░░   13.41 % 
-JavaScript               1 hr 1 min          ███░░░░░░░░░░░░░░░░░░░░░░   10.15 % 
-C#                       58 mins             ██░░░░░░░░░░░░░░░░░░░░░░░   09.66 % 
+Python                   49 mins             █████████████░░░░░░░░░░░░   53.61 % 
+JavaScript               35 mins             ██████████░░░░░░░░░░░░░░░   38.58 % 
+PHP                      4 mins              █░░░░░░░░░░░░░░░░░░░░░░░░   04.96 % 
+Other                    2 mins              █░░░░░░░░░░░░░░░░░░░░░░░░   02.85 % 
 
 🔥 Editors: 
-VS Code                  8 hrs 32 mins       █████████████████████░░░░   84.22 % 
-Codex CLI                1 hr 35 mins        ████░░░░░░░░░░░░░░░░░░░░░   15.78 % 
+Codex CLI                1 hr 27 mins        ████████████████████████░   94.96 % 
+VS Code                  4 mins              █░░░░░░░░░░░░░░░░░░░░░░░░   05.04 % 
 
 🐱‍💻 Projects: 
-Sunrise_admin            2 hrs 57 mins       ███████░░░░░░░░░░░░░░░░░░   29.21 % 
-Sunrise                  2 hrs 54 mins       ███████░░░░░░░░░░░░░░░░░░   28.70 % 
-InventorySystem          1 hr 53 mins        █████░░░░░░░░░░░░░░░░░░░░   18.58 % 
-pikash_flutter           1 hr 6 mins         ███░░░░░░░░░░░░░░░░░░░░░░   10.91 % 
-toeic-automation         1 hr 5 mins         ███░░░░░░░░░░░░░░░░░░░░░░   10.84 % 
+Sunrise_admin            49 mins             █████████████░░░░░░░░░░░░   53.61 % 
+toeic-automation         35 mins             ██████████░░░░░░░░░░░░░░░   38.58 % 
+Sunrise                  7 mins              ██░░░░░░░░░░░░░░░░░░░░░░░   07.81 % 
 
 💻 Operating System: 
-Windows                  10 hrs 8 mins       █████████████████████████   100.00 % 
+Windows                  1 hr 32 mins        █████████████████████████   100.00 % 
 ```
 
 **I Mostly Code in TypeScript** 
@@ -301,7 +298,7 @@ Svelte                   1 repo              ░░░░░░░░░░░�
 ![Lines of Code chart](https://raw.githubusercontent.com/vbatecan/vbatecan/main/assets/bar_graph.png)
 
 
- Last Updated on 08/12/2026 06:13:12 UTC
+ Last Updated on 09/12/2026 03:53:44 UTC
 <!--END_SECTION:waka-->
 
 
