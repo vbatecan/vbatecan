@@ -228,7 +228,7 @@
 
 > 📦 2.1 MB Used in GitHub's Storage 
  > 
-> 🏆 4,183 Contributions in the Year 2026
+> 🏆 4,209 Contributions in the Year 2026
  > 
 > 💼 Opted to Hire
  > 
@@ -263,33 +263,32 @@ Sunday                   1250 commits        ████░░░░░░░�
 🕑︎ Time Zone: Asia/Manila
 
 💬 Programming Languages: 
-Other                    5 hrs 40 mins       ███████████████░░░░░░░░░░   60.31 % 
-Dart                     56 mins             ███░░░░░░░░░░░░░░░░░░░░░░   10.02 % 
-Bash                     46 mins             ██░░░░░░░░░░░░░░░░░░░░░░░   08.15 % 
-JSON                     40 mins             ██░░░░░░░░░░░░░░░░░░░░░░░   07.13 % 
-SQL                      24 mins             █░░░░░░░░░░░░░░░░░░░░░░░░   04.33 % 
+Other                    14 hrs 56 mins      █████████████████░░░░░░░░   68.51 % 
+Dart                     2 hrs 36 mins       ███░░░░░░░░░░░░░░░░░░░░░░   11.93 % 
+JSON                     1 hr 2 mins         █░░░░░░░░░░░░░░░░░░░░░░░░   04.79 % 
+YAML                     48 mins             █░░░░░░░░░░░░░░░░░░░░░░░░   03.69 % 
+Bash                     28 mins             █░░░░░░░░░░░░░░░░░░░░░░░░   02.20 % 
 
 🔥 Editors: 
-VS Code                  7 hrs 39 mins       ██████████████████████░░░   86.11 % 
-Antigravity CLI          1 hr 12 mins        ███░░░░░░░░░░░░░░░░░░░░░░   13.56 % 
-Antigravity              1 min               ░░░░░░░░░░░░░░░░░░░░░░░░░   00.33 % 
-Codex CLI                0 secs              ░░░░░░░░░░░░░░░░░░░░░░░░░   00.00 % 
+VS Code                  21 hrs 46 mins      █████████████████████████   99.80 % 
+Antigravity              1 min               ░░░░░░░░░░░░░░░░░░░░░░░░░   00.13 % 
+Codex CLI                0 secs              ░░░░░░░░░░░░░░░░░░░░░░░░░   00.07 % 
 
 🐱‍💻 Projects: 
-pikash_flutter           4 hrs 10 mins       ████████████░░░░░░░░░░░░░   46.99 % 
-studytogether            1 hr 18 mins        ████░░░░░░░░░░░░░░░░░░░░░   14.76 % 
-GeminiProject            1 hr 9 mins         ███░░░░░░░░░░░░░░░░░░░░░░   13.09 % 
-Unknown Project          51 mins             ██░░░░░░░░░░░░░░░░░░░░░░░   09.67 % 
-hourtime                 49 mins             ██░░░░░░░░░░░░░░░░░░░░░░░   09.23 % 
+pikash_flutter           15 hrs 40 mins      ██████████████████░░░░░░░   71.85 % 
+ui-ux-craft-skills       2 hrs 30 mins       ███░░░░░░░░░░░░░░░░░░░░░░   11.48 % 
+hourtime                 1 hr 22 mins        ██░░░░░░░░░░░░░░░░░░░░░░░   06.27 % 
+Nytri                    45 mins             █░░░░░░░░░░░░░░░░░░░░░░░░   03.44 % 
+tahananpay               36 mins             █░░░░░░░░░░░░░░░░░░░░░░░░   02.78 % 
 
 💻 Operating System: 
-Linux                    8 hrs 53 mins       █████████████████████████   100.00 % 
+Linux                    21 hrs 48 mins      █████████████████████████   100.00 % 
 ```
 
 **I Mostly Code in TypeScript** 
 
 ```text
-TypeScript               37 repos            ███████░░░░░░░░░░░░░░░░░░   27.41 % 
+TypeScript               38 repos            ███████░░░░░░░░░░░░░░░░░░   28.15 % 
 Python                   36 repos            ███████░░░░░░░░░░░░░░░░░░   26.67 % 
 C#                       10 repos            ██░░░░░░░░░░░░░░░░░░░░░░░   07.41 % 
 JavaScript               5 repos             █░░░░░░░░░░░░░░░░░░░░░░░░   03.70 % 
@@ -303,7 +302,7 @@ ShaderLab                2 repos             ░░░░░░░░░░░�
 ![Lines of Code chart](https://raw.githubusercontent.com/vbatecan/vbatecan/main/assets/bar_graph.png)
 
 
- Last Updated on 17/12/2026 22:24:12 UTC
+ Last Updated on 18/12/2026 22:19:20 UTC
 <!--END_SECTION:waka-->
 
 
