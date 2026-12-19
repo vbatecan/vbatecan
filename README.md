@@ -228,7 +228,7 @@
 
 > 📦 2.1 MB Used in GitHub's Storage 
  > 
-> 🏆 4,209 Contributions in the Year 2026
+> 🏆 4,224 Contributions in the Year 2026
  > 
 > 💼 Opted to Hire
  > 
@@ -263,26 +263,26 @@ Sunday                   1250 commits        ████░░░░░░░�
 🕑︎ Time Zone: Asia/Manila
 
 💬 Programming Languages: 
-Other                    14 hrs 56 mins      █████████████████░░░░░░░░   68.51 % 
-Dart                     2 hrs 36 mins       ███░░░░░░░░░░░░░░░░░░░░░░   11.93 % 
-JSON                     1 hr 2 mins         █░░░░░░░░░░░░░░░░░░░░░░░░   04.79 % 
-YAML                     48 mins             █░░░░░░░░░░░░░░░░░░░░░░░░   03.69 % 
-Bash                     28 mins             █░░░░░░░░░░░░░░░░░░░░░░░░   02.20 % 
+Other                    9 hrs 50 mins       ████████████████░░░░░░░░░   63.24 % 
+Dart                     2 hrs 24 mins       ████░░░░░░░░░░░░░░░░░░░░░   15.42 % 
+JSON                     1 hr 2 mins         ██░░░░░░░░░░░░░░░░░░░░░░░   06.70 % 
+YAML                     47 mins             █░░░░░░░░░░░░░░░░░░░░░░░░   05.04 % 
+Bash                     28 mins             █░░░░░░░░░░░░░░░░░░░░░░░░   03.08 % 
 
 🔥 Editors: 
-VS Code                  21 hrs 46 mins      █████████████████████████   99.80 % 
-Antigravity              1 min               ░░░░░░░░░░░░░░░░░░░░░░░░░   00.13 % 
-Codex CLI                0 secs              ░░░░░░░░░░░░░░░░░░░░░░░░░   00.07 % 
+VS Code                  15 hrs 32 mins      █████████████████████████   99.81 % 
+Antigravity              1 min               ░░░░░░░░░░░░░░░░░░░░░░░░░   00.19 % 
+Codex CLI                0 secs              ░░░░░░░░░░░░░░░░░░░░░░░░░   00.01 % 
 
 🐱‍💻 Projects: 
-pikash_flutter           15 hrs 40 mins      ██████████████████░░░░░░░   71.85 % 
-ui-ux-craft-skills       2 hrs 30 mins       ███░░░░░░░░░░░░░░░░░░░░░░   11.48 % 
-hourtime                 1 hr 22 mins        ██░░░░░░░░░░░░░░░░░░░░░░░   06.27 % 
-Nytri                    45 mins             █░░░░░░░░░░░░░░░░░░░░░░░░   03.44 % 
-tahananpay               36 mins             █░░░░░░░░░░░░░░░░░░░░░░░░   02.78 % 
+pikash_flutter           12 hrs 35 mins      ████████████████████░░░░░   80.87 % 
+ui-ux-craft-skills       1 hr 14 mins        ██░░░░░░░░░░░░░░░░░░░░░░░   07.99 % 
+hourtime                 49 mins             █░░░░░░░░░░░░░░░░░░░░░░░░   05.27 % 
+Projects                 36 mins             █░░░░░░░░░░░░░░░░░░░░░░░░   03.87 % 
+tahananpay               15 mins             ░░░░░░░░░░░░░░░░░░░░░░░░░   01.70 % 
 
 💻 Operating System: 
-Linux                    21 hrs 48 mins      █████████████████████████   100.00 % 
+Linux                    15 hrs 34 mins      █████████████████████████   100.00 % 
 ```
 
 **I Mostly Code in TypeScript** 
@@ -302,7 +302,7 @@ ShaderLab                2 repos             ░░░░░░░░░░░�
 ![Lines of Code chart](https://raw.githubusercontent.com/vbatecan/vbatecan/main/assets/bar_graph.png)
 
 
- Last Updated on 18/12/2026 22:19:20 UTC
+ Last Updated on 19/12/2026 21:36:21 UTC
 <!--END_SECTION:waka-->
 
 
