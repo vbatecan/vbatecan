@@ -222,19 +222,19 @@
 [![Total coding time](https://wakatime.com/badge/user/440d9c4b-6f03-44a6-8e43-16169a251e1f.svg)](https://wakatime.com/@vbatecan)
 
 <!--START_SECTION:waka-->
-![AI Code Time](http://img.shields.io/badge/AI%20Code%20Time-838%20hrs%2054%20mins-blue?style=flat)
+![AI Code Time](http://img.shields.io/badge/AI%20Code%20Time-845%20hrs%2051%20mins-blue?style=flat)
 
 **🐱 My GitHub Data** 
 
 > 📦 2.1 MB Used in GitHub's Storage 
  > 
-> 🏆 4,243 Contributions in the Year 2026
+> 🏆 4,256 Contributions in the Year 2026
  > 
 > 💼 Opted to Hire
  > 
-> 📜 80 Public Repositories 
+> 📜 81 Public Repositories 
  > 
-> 🔑 72 Private Repositories 
+> 🔑 73 Private Repositories 
  > 
 **I'm an Early 🐤** 
 
@@ -263,36 +263,36 @@ Sunday                   1250 commits        ████░░░░░░░�
 🕑︎ Time Zone: Asia/Manila
 
 💬 Programming Languages: 
-Other                    9 hrs 50 mins       ████████████████░░░░░░░░░   63.24 % 
-Dart                     2 hrs 24 mins       ████░░░░░░░░░░░░░░░░░░░░░   15.42 % 
-JSON                     1 hr 2 mins         ██░░░░░░░░░░░░░░░░░░░░░░░   06.70 % 
-YAML                     47 mins             █░░░░░░░░░░░░░░░░░░░░░░░░   05.04 % 
-Bash                     28 mins             █░░░░░░░░░░░░░░░░░░░░░░░░   03.08 % 
+Other                    6 hrs 4 mins        █████████████░░░░░░░░░░░░   53.10 % 
+Dart                     1 hr 19 mins        ███░░░░░░░░░░░░░░░░░░░░░░   11.61 % 
+YAML                     58 mins             ██░░░░░░░░░░░░░░░░░░░░░░░   08.59 % 
+TypeScript               54 mins             ██░░░░░░░░░░░░░░░░░░░░░░░   07.94 % 
+Markdown                 40 mins             █░░░░░░░░░░░░░░░░░░░░░░░░   05.88 % 
 
 🔥 Editors: 
-VS Code                  15 hrs 32 mins      █████████████████████████   99.81 % 
-Antigravity              1 min               ░░░░░░░░░░░░░░░░░░░░░░░░░   00.19 % 
-Codex CLI                0 secs              ░░░░░░░░░░░░░░░░░░░░░░░░░   00.01 % 
+WebStorm                 6 hrs 36 mins       ██████████████░░░░░░░░░░░   57.85 % 
+VS Code                  4 hrs 19 mins       █████████░░░░░░░░░░░░░░░░   37.84 % 
+Antigravity              29 mins             █░░░░░░░░░░░░░░░░░░░░░░░░   04.31 % 
 
 🐱‍💻 Projects: 
-pikash_flutter           12 hrs 35 mins      ████████████████████░░░░░   80.87 % 
-ui-ux-craft-skills       1 hr 14 mins        ██░░░░░░░░░░░░░░░░░░░░░░░   07.99 % 
-hourtime                 49 mins             █░░░░░░░░░░░░░░░░░░░░░░░░   05.27 % 
-Projects                 36 mins             █░░░░░░░░░░░░░░░░░░░░░░░░   03.87 % 
-tahananpay               15 mins             ░░░░░░░░░░░░░░░░░░░░░░░░░   01.70 % 
+pikash_flutter           7 hrs 8 mins        ████████████████░░░░░░░░░   62.52 % 
+threads-outreach         1 hr 19 mins        ███░░░░░░░░░░░░░░░░░░░░░░   11.62 % 
+tinspo                   1 hr 8 mins         ██░░░░░░░░░░░░░░░░░░░░░░░   09.95 % 
+hourtime                 49 mins             ██░░░░░░░░░░░░░░░░░░░░░░░   07.18 % 
+ams_react                24 mins             █░░░░░░░░░░░░░░░░░░░░░░░░   03.63 % 
 
 💻 Operating System: 
-Linux                    15 hrs 34 mins      █████████████████████████   100.00 % 
+Linux                    11 hrs 25 mins      █████████████████████████   100.00 % 
 ```
 
 **I Mostly Code in TypeScript** 
 
 ```text
-TypeScript               38 repos            ███████░░░░░░░░░░░░░░░░░░   28.15 % 
-Python                   36 repos            ███████░░░░░░░░░░░░░░░░░░   26.67 % 
-C#                       10 repos            ██░░░░░░░░░░░░░░░░░░░░░░░   07.41 % 
-JavaScript               5 repos             █░░░░░░░░░░░░░░░░░░░░░░░░   03.70 % 
-ShaderLab                2 repos             ░░░░░░░░░░░░░░░░░░░░░░░░░   01.48 % 
+TypeScript               38 repos            ███████░░░░░░░░░░░░░░░░░░   27.74 % 
+Python                   36 repos            ███████░░░░░░░░░░░░░░░░░░   26.28 % 
+JavaScript               5 repos             █░░░░░░░░░░░░░░░░░░░░░░░░   03.65 % 
+ShaderLab                2 repos             ░░░░░░░░░░░░░░░░░░░░░░░░░   01.46 % 
+HTML                     1 repo              ░░░░░░░░░░░░░░░░░░░░░░░░░   00.73 % 
 ```
 
 
@@ -302,7 +302,7 @@ ShaderLab                2 repos             ░░░░░░░░░░░�
 ![Lines of Code chart](https://raw.githubusercontent.com/vbatecan/vbatecan/main/assets/bar_graph.png)
 
 
- Last Updated on 20/12/2026 21:52:44 UTC
+ Last Updated on 22/12/2026 00:59:03 UTC
 <!--END_SECTION:waka-->
 
 
