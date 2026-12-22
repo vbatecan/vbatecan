@@ -226,9 +226,9 @@
 
 **🐱 My GitHub Data** 
 
-> 📦 2.1 MB Used in GitHub's Storage 
+> 📦 2.2 MB Used in GitHub's Storage 
  > 
-> 🏆 4,256 Contributions in the Year 2026
+> 🏆 4,265 Contributions in the Year 2026
  > 
 > 💼 Opted to Hire
  > 
@@ -263,26 +263,26 @@ Sunday                   1250 commits        ████░░░░░░░�
 🕑︎ Time Zone: Asia/Manila
 
 💬 Programming Languages: 
-Other                    6 hrs 4 mins        █████████████░░░░░░░░░░░░   53.10 % 
-Dart                     1 hr 19 mins        ███░░░░░░░░░░░░░░░░░░░░░░   11.61 % 
-YAML                     58 mins             ██░░░░░░░░░░░░░░░░░░░░░░░   08.59 % 
-TypeScript               54 mins             ██░░░░░░░░░░░░░░░░░░░░░░░   07.94 % 
-Markdown                 40 mins             █░░░░░░░░░░░░░░░░░░░░░░░░   05.88 % 
+Other                    4 hrs 47 mins       ████████████████░░░░░░░░░   63.07 % 
+TypeScript               54 mins             ███░░░░░░░░░░░░░░░░░░░░░░   11.96 % 
+Markdown                 40 mins             ██░░░░░░░░░░░░░░░░░░░░░░░   08.86 % 
+YAML                     38 mins             ██░░░░░░░░░░░░░░░░░░░░░░░   08.55 % 
+Dart                     26 mins             █░░░░░░░░░░░░░░░░░░░░░░░░   05.73 % 
 
 🔥 Editors: 
-WebStorm                 6 hrs 36 mins       ██████████████░░░░░░░░░░░   57.85 % 
-VS Code                  4 hrs 19 mins       █████████░░░░░░░░░░░░░░░░   37.84 % 
-Antigravity              29 mins             █░░░░░░░░░░░░░░░░░░░░░░░░   04.31 % 
+WebStorm                 6 hrs 36 mins       ███████████████████████░░   92.46 % 
+Antigravity              27 mins             ██░░░░░░░░░░░░░░░░░░░░░░░   06.48 % 
+VS Code                  4 mins              ░░░░░░░░░░░░░░░░░░░░░░░░░   01.07 % 
 
 🐱‍💻 Projects: 
-pikash_flutter           7 hrs 8 mins        ████████████████░░░░░░░░░   62.52 % 
-threads-outreach         1 hr 19 mins        ███░░░░░░░░░░░░░░░░░░░░░░   11.62 % 
-tinspo                   1 hr 8 mins         ██░░░░░░░░░░░░░░░░░░░░░░░   09.95 % 
-hourtime                 49 mins             ██░░░░░░░░░░░░░░░░░░░░░░░   07.18 % 
-ams_react                24 mins             █░░░░░░░░░░░░░░░░░░░░░░░░   03.63 % 
+pikash_flutter           3 hrs 45 mins       █████████████░░░░░░░░░░░░   52.45 % 
+threads-outreach         1 hr 19 mins        █████░░░░░░░░░░░░░░░░░░░░   18.56 % 
+tinspo                   1 hr 8 mins         ████░░░░░░░░░░░░░░░░░░░░░   15.90 % 
+ams_react                24 mins             █░░░░░░░░░░░░░░░░░░░░░░░░   05.80 % 
+Nytri                    23 mins             █░░░░░░░░░░░░░░░░░░░░░░░░   05.56 % 
 
 💻 Operating System: 
-Linux                    11 hrs 25 mins      █████████████████████████   100.00 % 
+Linux                    7 hrs 8 mins        █████████████████████████   100.00 % 
 ```
 
 **I Mostly Code in TypeScript** 
@@ -302,7 +302,7 @@ HTML                     1 repo              ░░░░░░░░░░░�
 ![Lines of Code chart](https://raw.githubusercontent.com/vbatecan/vbatecan/main/assets/bar_graph.png)
 
 
- Last Updated on 22/12/2026 00:59:03 UTC
+ Last Updated on 22/12/2026 23:28:08 UTC
 <!--END_SECTION:waka-->
 
 
