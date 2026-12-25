@@ -263,28 +263,28 @@ Sunday                   1250 commits        ████░░░░░░░�
 🕑︎ Time Zone: Asia/Manila
 
 💬 Programming Languages: 
-Other                    26 hrs 45 mins      ███████████░░░░░░░░░░░░░░   43.27 % 
-Python                   10 hrs 56 mins      ████░░░░░░░░░░░░░░░░░░░░░   17.70 % 
-Markdown                 6 hrs 36 mins       ███░░░░░░░░░░░░░░░░░░░░░░   10.69 % 
-Dart                     3 hrs 57 mins       ██░░░░░░░░░░░░░░░░░░░░░░░   06.41 % 
-TypeScript               3 hrs 3 mins        █░░░░░░░░░░░░░░░░░░░░░░░░   04.94 % 
+Other                    12 hrs 15 mins      ███████░░░░░░░░░░░░░░░░░░   27.56 % 
+Python                   10 hrs 56 mins      ██████░░░░░░░░░░░░░░░░░░░   24.63 % 
+Markdown                 6 hrs 36 mins       ████░░░░░░░░░░░░░░░░░░░░░   14.88 % 
+TypeScript               3 hrs 3 mins        ██░░░░░░░░░░░░░░░░░░░░░░░   06.87 % 
+Checksums                2 hrs 5 mins        █░░░░░░░░░░░░░░░░░░░░░░░░   04.71 % 
 
 🔥 Editors: 
-WebStorm                 32 hrs 13 mins      █████████████░░░░░░░░░░░░   52.11 % 
-Codex Vscode             23 hrs 37 mins      ██████████░░░░░░░░░░░░░░░   38.21 % 
-Antigravity              2 hrs 46 mins       █░░░░░░░░░░░░░░░░░░░░░░░░   04.49 % 
-VS Code                  2 hrs 39 mins       █░░░░░░░░░░░░░░░░░░░░░░░░   04.31 % 
-Antigravity CLI          32 mins             ░░░░░░░░░░░░░░░░░░░░░░░░░   00.87 % 
+Codex Vscode             23 hrs 37 mins      █████████████░░░░░░░░░░░░   53.16 % 
+WebStorm                 14 hrs 50 mins      ████████░░░░░░░░░░░░░░░░░   33.39 % 
+Antigravity              2 hrs 46 mins       ██░░░░░░░░░░░░░░░░░░░░░░░   06.25 % 
+VS Code                  2 hrs 39 mins       █░░░░░░░░░░░░░░░░░░░░░░░░   05.99 % 
+Antigravity CLI          32 mins             ░░░░░░░░░░░░░░░░░░░░░░░░░   01.21 % 
 
 🐱‍💻 Projects: 
-pikash_ml                19 hrs 2 mins       ████████░░░░░░░░░░░░░░░░░   30.81 % 
-pikash_flutter           14 hrs 21 mins      ██████░░░░░░░░░░░░░░░░░░░   23.23 % 
-pikash_tanaw             7 hrs 13 mins       ███░░░░░░░░░░░░░░░░░░░░░░   11.69 % 
-tinspo                   5 hrs 29 mins       ██░░░░░░░░░░░░░░░░░░░░░░░   08.88 % 
-ams_react                2 hrs 48 mins       █░░░░░░░░░░░░░░░░░░░░░░░░   04.54 % 
+pikash_ml                19 hrs 2 mins       ███████████░░░░░░░░░░░░░░   42.85 % 
+tinspo                   5 hrs 29 mins       ███░░░░░░░░░░░░░░░░░░░░░░   12.35 % 
+pikash_flutter           4 hrs 55 mins       ███░░░░░░░░░░░░░░░░░░░░░░   11.06 % 
+pikash-web               2 hrs 38 mins       █░░░░░░░░░░░░░░░░░░░░░░░░   05.95 % 
+threads-outreach         2 hrs 16 mins       █░░░░░░░░░░░░░░░░░░░░░░░░   05.13 % 
 
 💻 Operating System: 
-Linux                    61 hrs 49 mins      █████████████████████████   100.00 % 
+Linux                    44 hrs 27 mins      █████████████████████████   100.00 % 
 ```
 
 **I Mostly Code in TypeScript** 
@@ -304,7 +304,7 @@ HTML                     1 repo              ░░░░░░░░░░░�
 ![Lines of Code chart](https://raw.githubusercontent.com/vbatecan/vbatecan/main/assets/bar_graph.png)
 
 
- Last Updated on 24/12/2026 23:12:31 UTC
+ Last Updated on 25/12/2026 23:09:14 UTC
 <!--END_SECTION:waka-->
 
 
