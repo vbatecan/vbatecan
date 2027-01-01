@@ -228,7 +228,7 @@
 
 > 📦 2.4 MB Used in GitHub's Storage 
  > 
-> 🏆 4,843 Contributions in the Year 2026
+> 🏆 101 Contributions in the Year 2027
  > 
 > 💼 Opted to Hire
  > 
@@ -263,25 +263,25 @@ Sunday                   1250 commits        ████░░░░░░░�
 🕑︎ Time Zone: Asia/Manila
 
 💬 Programming Languages: 
-TypeScript               15 hrs 51 mins      ████████░░░░░░░░░░░░░░░░░   33.53 % 
-Dart                     12 hrs 47 mins      ███████░░░░░░░░░░░░░░░░░░   27.02 % 
-Markdown                 7 hrs 12 mins       ████░░░░░░░░░░░░░░░░░░░░░   15.24 % 
-Other                    6 hrs 27 mins       ███░░░░░░░░░░░░░░░░░░░░░░   13.64 % 
-SQL                      1 hr 32 mins        █░░░░░░░░░░░░░░░░░░░░░░░░   03.25 % 
+Dart                     12 hrs 47 mins      █████████░░░░░░░░░░░░░░░░   35.43 % 
+TypeScript               9 hrs 8 mins        ██████░░░░░░░░░░░░░░░░░░░   25.32 % 
+Markdown                 6 hrs 36 mins       █████░░░░░░░░░░░░░░░░░░░░   18.33 % 
+Other                    2 hrs 35 mins       ██░░░░░░░░░░░░░░░░░░░░░░░   07.18 % 
+SQL                      1 hr 32 mins        █░░░░░░░░░░░░░░░░░░░░░░░░   04.26 % 
 
 🔥 Editors: 
-VS Code                  46 hrs 18 mins      ████████████████████████░   97.87 % 
-Antigravity              1 hr                █░░░░░░░░░░░░░░░░░░░░░░░░   02.13 % 
+VS Code                  35 hrs 50 mins      █████████████████████████   99.33 % 
+Antigravity              14 mins             ░░░░░░░░░░░░░░░░░░░░░░░░░   00.67 % 
 
 🐱‍💻 Projects: 
-pikash_flutter           26 hrs 12 mins      ██████████████░░░░░░░░░░░   55.38 % 
-infra-architect          16 hrs 32 mins      █████████░░░░░░░░░░░░░░░░   34.96 % 
-tinspo                   2 hrs 5 mins        █░░░░░░░░░░░░░░░░░░░░░░░░   04.41 % 
-pikash-manager           45 mins             ░░░░░░░░░░░░░░░░░░░░░░░░░   01.59 % 
-jiji-portfolio           25 mins             ░░░░░░░░░░░░░░░░░░░░░░░░░   00.89 % 
+pikash_flutter           23 hrs 32 mins      ████████████████░░░░░░░░░   65.25 % 
+infra-architect          8 hrs 56 mins       ██████░░░░░░░░░░░░░░░░░░░   24.79 % 
+tinspo                   2 hrs 5 mins        █░░░░░░░░░░░░░░░░░░░░░░░░   05.78 % 
+jiji-portfolio           25 mins             ░░░░░░░░░░░░░░░░░░░░░░░░░   01.16 % 
+pikash-manager           18 mins             ░░░░░░░░░░░░░░░░░░░░░░░░░   00.87 % 
 
 💻 Operating System: 
-Linux                    47 hrs 19 mins      █████████████████████████   100.00 % 
+Linux                    36 hrs 5 mins       █████████████████████████   100.00 % 
 ```
 
 **I Mostly Code in TypeScript** 
@@ -301,7 +301,7 @@ HTML                     1 repo              ░░░░░░░░░░░�
 ![Lines of Code chart](https://raw.githubusercontent.com/vbatecan/vbatecan/main/assets/bar_graph.png)
 
 
- Last Updated on 31/12/2026 23:50:49 UTC
+ Last Updated on 01/01/2027 23:59:25 UTC
 <!--END_SECTION:waka-->
 
 
